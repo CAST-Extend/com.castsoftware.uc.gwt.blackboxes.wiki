@@ -30,9 +30,16 @@ How can one notice such a configuration is required ?
 In case of Maven project files, the following dependency is found in pom.xml:    
 ```xml
 <dependency>    
-  <groupId>google.TBD</groupId>    
-  <artifactId>TBD</artifactId>    
-  <version>4.5.8</version>    
+  <groupId>com.google.gwt</groupId>    
+  <artifactId>gwt-user</artifactId>    
+  <version>2.6.0</version>
+  <scope>provided</scope> 
+</dependency>
+<dependency>
+    <groupId>com.google.gwt</groupId>
+    <artifactId>gwt-servlet</artifactId>
+    <version>2.9.0</version>
+    <scope>runtime</scope>
 </dependency>
 ``` 
 
@@ -40,7 +47,6 @@ Inside the Java source code, the following import are made:
 ```java
 import com.google.gwt.user.client.ui.ListBox;
 import com.google.gwt.user.client.ui.RichTextArea;
-
 ``` 
 
 
