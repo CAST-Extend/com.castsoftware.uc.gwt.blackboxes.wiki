@@ -27,7 +27,7 @@ This extension provides a blackbox file defining additional input methods not co
 When your JEE application to analyses uses GWT (Google Web Toolkit) for its presentation layer. Some methods have to be considered as tainted input, and you want to enable User input check Data flow analyzer with accurate results for the dataflow-computed quality rules.
 Please note these definitions are now integrated in AIP Core definitions, since AIP 8.3.27.   
 See [RNs 8.3.27](https://doc.castsoftware.com/display/DOC83/Changes+or+new+features+-+8.3.27#Changesornewfeatures-8.3.27-UserInputSecurity).   
-So usage of this extension should be limited to release below 8.3.27.    
+So usage of this extension should be limited to AIP releases below 8.3.27.    
 
 How can one notice such a configuration is required ?     
 In case of Maven project files, the following dependency is found in pom.xml:    
