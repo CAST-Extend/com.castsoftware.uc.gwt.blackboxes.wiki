@@ -57,13 +57,13 @@ import com.google.gwt.user.client.ui.RichTextArea;
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| Google Web Toolkit       |com.google.gwt.dom.client.InputElement     | not yet defined  |      
-| Google Web Toolkit       |com.google.gwt.user.client.ui.ListBox      | not yet defined  |    
-| Google Web Toolkit       |com.google.gwt.user.client.ui.RichTextArea | not yet defined  |    
-| Google Web Toolkit       |com.google.gwt.user.client.ui.SuggestBox   | not yet defined  |    
-| Google Web Toolkit       |com.google.gwt.user.client.ui.TextBoxBase  | not yet defined  |    
-| Google Web Toolkit       |com.google.gwt.user.client.ui.ValueBoxBase | not yet defined  |    
-| Google Web Toolkit       |com.google.gwt.user.datepicker.client.DateBox  | not yet defined  |    
+| Google Web Toolkit       |com.google.gwt.dom.client.InputElement     | 8.3.27  |      
+| Google Web Toolkit       |com.google.gwt.user.client.ui.ListBox      | 8.3.27  |    
+| Google Web Toolkit       |com.google.gwt.user.client.ui.RichTextArea | 8.3.27  |    
+| Google Web Toolkit       |com.google.gwt.user.client.ui.SuggestBox   | 8.3.27  |    
+| Google Web Toolkit       |com.google.gwt.user.client.ui.TextBoxBase  | 8.3.27  |    
+| Google Web Toolkit       |com.google.gwt.user.client.ui.ValueBoxBase | 8.3.27  |    
+| Google Web Toolkit       |com.google.gwt.user.datepicker.client.DateBox  | 8.3.27  |    
 
 **Upside** (not yet implemented)
 
